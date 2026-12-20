@@ -81,9 +81,9 @@ My work blends backend robustness with frontend clarity, powering education, non
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=makkahwi&layout=compact&theme=react&hide_border=true)
 
 <!-- STATS:START -->
-**Updated:** 2026-12-13 10:10 UTC
+**Updated:** 2026-12-20 02:12 UTC
 
-**Window:** 2026-12-07 → 2026-12-13
+**Window:** 2026-12-14 → 2026-12-20
 
 **Impact this week:**
 
